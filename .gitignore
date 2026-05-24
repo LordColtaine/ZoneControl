@@ -1,0 +1,20 @@
+# Unreal Engine Generated Files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Visual Studio / Rider Caches
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+
+# OS hidden files
+.DS_Store
+Thumbs.db
